@@ -871,5 +871,14 @@
     "amountIn": "0.002 tBNB",
     "tx": "0x1431dcfa29a10993a8f83a0e7a6f557a52083d39313ecd582d56fb114bdb33b5",
     "explorer": "https://testnet.bscscan.com/tx/0x1431dcfa29a10993a8f83a0e7a6f557a52083d39313ecd582d56fb114bdb33b5"
+  },
+  {
+    "time": "2026-12-18T09:31:30.435Z",
+    "side": "BUY",
+    "price": 435.1666639444203,
+    "quote": "BUSD",
+    "amountIn": "0.939152132008106736 BUSD",
+    "tx": "0x64a2b8b868ea09e02c046e2056560e266c52aedae2d44e4401a78e08a602f6d3",
+    "explorer": "https://testnet.bscscan.com/tx/0x64a2b8b868ea09e02c046e2056560e266c52aedae2d44e4401a78e08a602f6d3"
   }
 ]
